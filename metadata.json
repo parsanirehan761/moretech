@@ -1,0 +1,6 @@
+{
+  "name": "Moretech",
+  "description": "More Tech. More Growth. Software development, mobile apps, UI/UX, and IT solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

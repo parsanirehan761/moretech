@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Moretech</string>
+    <string name="brand_tagline">More Tech. More Growth.</string>
+    <string name="cd_toggle_theme">Toggle dark and light theme</string>
+    <string name="cd_open_menu">Open navigation menu</string>
+    <string name="cd_moretech_logo">Moretech logo</string>
+    <string name="cd_hero_banner">Moretech modern software engineering studio</string>
+    <string name="cta_free_quote">Get a Free Quote</string>
+</resources>
